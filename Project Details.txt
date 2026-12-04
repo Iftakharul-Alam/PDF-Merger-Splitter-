@@ -1,0 +1,33 @@
+PDF Merger & Splitter — Complete Python Software
+
+Language: Python 3.10+
+GUI: Tkinter
+PDF Library: pypdf
+Platforms: Windows, macOS, Linux
+
+Software features
+- PDF Merger: Combine multiple PDFs into one document.
+- File reordering: Move PDFs up or down before merging.
+- PDF Splitter: Split a PDF into individual pages.
+- Custom page ranges: Extract pages such as 1-5, 8, 12-15.
+- Batch splitting: Split a PDF every 5, 10, or any specified number of pages.
+- Document information: Display total pages and file sizes.
+- Progress indicator: Track operations.
+- Safe output handling: Avoid overwriting existing files.
+- Password-protected PDF support: Open encrypted PDFs when the correct password is supplied.
+- Activity logs: Display completed operations and errors.
+- Desktop interface: No command-line knowledge required after installation.
+
+
+How to install and run
+Step 1 — Download and extract the ZIP file.
+Step 2 — Open the extracted folder in VS Code or a terminal.
+Step 3 — Install the required library:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4 — Start the application:
+Bash
+python pdf_merger_splitter.py
+
+Step 5 — Use the Merge PDFs or Split PDF tab to process your documents.
